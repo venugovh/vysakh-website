@@ -22,7 +22,7 @@ def page(rel, title, body, active, desc=""):
 <title>{e(title)} · {NAME}</title><meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{e(title)} · {NAME}"><meta property="og:url" content="{SITE}"><meta name="description" content="{e(desc or title)}">
 {THEME_INIT}
 <link rel="stylesheet" href="{rel}css/site.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4e8c'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' text-anchor='middle' fill='white'%3EVV%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="{rel}favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="{rel}img/icon/favicon-32.png"><link rel="icon" type="image/svg+xml" href="{rel}img/icon/favicon.svg"><link rel="apple-touch-icon" href="{rel}img/icon/apple-touch-icon.png">
 </head><body>
 <header class="nav"><div class="wrap"><a href="{rel}index.html" class="mark">{NAME}<small>Ph.D. · Lead Engineer</small></a>
 <nav><ul>{nav}</ul><button class="menu-btn" id="menu-btn" type="button" aria-label="Menu">Menu</button>
