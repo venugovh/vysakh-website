@@ -78,7 +78,7 @@ def build_index():
   <p class="lede">I'm a Lead Engineer at GE Aerospace Research in Niskayuna, New York. I solve problems in computational geometry, design automation and advanced manufacturing for aerospace applications, bringing topology optimization, machine learning and manufacturing knowledge together in the design model.</p>
   <div class="cta"><a class="btn primary" href="research/index.html">Explore my research</a><a class="btn ghost" href="cv.html">CV</a></div>
   {social()}
-</div><img class="portrait" src="img/portrait.png" alt="Portrait of {NAME}"></div></div>
+</div><img class="portrait" src="img/portrait.jpg" alt="Portrait of {NAME}"></div></div>
 <section><div class="wrap"><div class="sec-head"><div class="sec-num">01 · About</div><h2>Professional journey</h2></div>
 <div class="body"><div></div><div class="prose">
 <p class="lead">I hold a Ph.D. and M.S. in Mechanical Engineering from the University of Cincinnati, and a bachelor's degree in Mechanical Engineering from Visvesvaraya National Institute of Technology, Nagpur.</p>
