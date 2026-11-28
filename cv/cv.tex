@@ -1,0 +1,104 @@
+% Curriculum vitae -- Vysakh Venugopal
+% Compile with: pdflatex cv.tex   (standard TeX Live packages only)
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.6in,top=0.55in,bottom=0.55in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem,titlesec,xcolor,tabularx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tikz}
+% Hand-drawn link icons (no external icon fonts needed)
+\newcommand{\iconglobe}{\tikz[baseline=-0.6ex,scale=1.2,line width=0.5pt,navy]{\draw (0,0) circle (0.66ex); \draw (0,0) ellipse (0.28ex and 0.66ex); \draw (-0.66ex,0)--(0.66ex,0);}}
+\newcommand{\iconprofile}{\tikz[baseline=-0.6ex,scale=1.15]{\fill[navy,rounded corners=0.25ex] (-0.72ex,-0.72ex) rectangle (0.72ex,0.72ex); \fill[white] (0,0.2ex) circle (0.24ex); \fill[white] (-0.42ex,-0.52ex) arc (180:0:0.42ex) -- cycle;}}
+\newcommand{\iconscholar}{\tikz[baseline=-0.6ex,scale=1.15]{\fill[navy] (-0.75ex,0.15ex)--(0,0.55ex)--(0.75ex,0.15ex)--(0,-0.25ex)--cycle; \fill[navy] (-0.42ex,-0.05ex)--(-0.42ex,-0.5ex) arc (180:360:0.42ex and 0.2ex) -- (0.42ex,-0.05ex) -- (0,-0.25ex) -- cycle;}}
+\definecolor{navy}{HTML}{1F4E8C}\definecolor{grey}{HTML}{6B7079}\definecolor{rust}{HTML}{C2562B}
+\hypersetup{colorlinks,urlcolor=navy,linkcolor=navy,pdftitle={Vysakh Venugopal -- CV},pdfauthor={Vysakh Venugopal}}
+\titleformat{\section}{\large\scshape\color{navy}}{}{0em}{}[\vspace{-7pt}{\color{navy}\rule{\textwidth}{0.6pt}}]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\setlist[itemize]{leftmargin=1.1em,itemsep=1pt,topsep=2pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.5em,itemsep=2pt,topsep=2pt,parsep=0pt}
+\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\emergencystretch}{3em}\sloppy
+% \entry{title}{dates}{organization}{location}
+\newcommand{\entry}[4]{\textbf{#1}\hfill{\color{grey}\small #2}\\{\color{navy}#3}\hfill{\color{grey}\small #4}\par\vspace{1pt}}
+\newcommand{\me}{\textbf{V.~Venugopal}}
+\newcommand{\todo}[1]{{\color{rust}[#1]}}
+
+\begin{document}
+{\LARGE\textbf{Vysakh Venugopal}, Ph.D.}\hfill{\small Lead Engineer, GE Aerospace Research}\\[3pt]
+{\small NY \quad \href{https://vysakhvenugopal.com}{\iconglobe\,Website} \quad \href{https://www.linkedin.com/in/venugopalvysakh}{\iconprofile\,LinkedIn} \quad \href{https://scholar.google.com/citations?user=OyPZyR4AAAAJ}{\iconscholar\,Google Scholar}}
+
+\section{Summary}
+Engineer working on computational geometry, design automation and advanced manufacturing for aerospace. Ph.D.\ research developed design optimization and machine-learning methods for additive manufacturing (AM): multi-material lattice topology optimization, design-for-AM (DfAM) filters, reinforcement-learning generative design, and computational-geometry methods for powder entrapment detection and removal. Industry-sponsored research with Raytheon Technologies, Eaton and GE Aerospace; provisional patent application for automatic cranial implant design (UC Digital Innovation Hub).
+
+\section{Education}
+\entry{Ph.D., Mechanical Engineering}{2019 -- 2023}{University of Cincinnati}{Cincinnati, OH}
+GPA 4.0/4.0 \;$\cdot$\; Advisor: Prof.\ Sam Anand\\
+\emph{Dissertation: Design Optimization and Machine Learning Methods for Additive Manufacturing} (defended Oct.\ 2023)\\[4pt]
+\entry{M.S., Mechanical Engineering}{2016 -- 2019}{University of Cincinnati}{Cincinnati, OH}
+GPA 3.99/4.0 \;$\cdot$\; Advisor: Prof.\ Sam Anand\\
+\emph{Thesis: Design of Multi-Material Lattice Structures with Tailorable Material Properties using Density-Based Topology Optimization}\\[4pt]
+\entry{Bachelor's Degree, Mechanical Engineering}{2010 -- 2014}{Visvesvaraya National Institute of Technology}{Nagpur, India}
+
+\section{Experience}
+\entry{Lead Engineer}{2023 -- present}{GE Aerospace Research}{Niskayuna, NY}
+\begin{itemize}
+\item Advanced manufacturing and inspection technologies for GE Aerospace applications.
+\item Computer-aided methods to plan, analyze and optimize manufacturing and inspection of complex 3D geometries; DfAM; performance characterization of as-manufactured and in-service parts.
+\item CAD algorithms with the Siemens NX Open API; geometric algorithms for inspection services.
+\end{itemize}
+\entry{Fellow Intern}{May -- Aug.\ 2023}{GE Research}{Niskayuna, NY}
+\begin{itemize}
+\item Mathematical and algorithmic models in computational geometry, CAD and CAM; inspection and simulation software modules.
+\item Prototype software for optimized part design for AM in Siemens NX using NX Open (C\# and C++).
+\end{itemize}
+\entry{Research Assistant}{2017 -- 2023}{Center for Global Design and Manufacturing, University of Cincinnati}{Cincinnati, OH}
+\begin{itemize}
+\item \textit{Eaton (2022--23):} DfAM-integrated multi-physics topology optimization for lightweight heat exchangers using PETSc, finite elements and HPC in C++; DfAM-constrained generative design with GANs and other ML methods.
+\item \textit{Raytheon Technologies (2021--22):} open-source tool for 3D geometric feature detection in triangular meshes for powder entrapment in AM (Python, VTK, ray tracing).
+\item \textit{UC Siemens Simulation Technology Center (2018--19):} course modules and white papers integrating Siemens NX and AM software into curricula.
+\item \textit{OFRN \& UDRI (2017--18):} multi-material lattice composite structures with tailored mechanical and thermal properties and DfAM constraints for directed energy deposition (MATLAB).
+\end{itemize}
+\entry{Teaching Assistant}{2019 -- 2021}{Department of Mechanical Engineering, University of Cincinnati}{Cincinnati, OH}
+\begin{itemize}
+\item MECH 5124/6024 Computational Methods in AM; MECH 2060 Manufacturing Processes. Lectured on topology optimization and AM design parameters using Siemens NX.
+\end{itemize}
+
+\section{Research and Industry Proposals}
+\begin{itemize}
+\item Eaton Corporation: \emph{Machine Learning-Based Intelligent Design and AM of Lightweight Heat Exchangers}; \$380K Phase I and \$200K Phase II (15 months each), May 2022.
+\item Raytheon Technologies: \emph{Entrapped Powder Detection and Removal Tool for PBFAM Processes}; \$311K contract, June 2021.
+\item NIST, with University of Louisville and Hexagon: \emph{Increasing Metal AM Reliability in MF3}; proposal, June 2022.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}p{3.4cm}X@{}}
+\textbf{Languages} & Python, MATLAB, C/C++, C\#\\
+\textbf{APIs} & Siemens NX Open (C++ and .NET)\\
+\textbf{CAD/FEA} & Siemens NX, SolidWorks, ANSYS Mechanical and Workbench, Autodesk Netfabb\\
+\textbf{Libraries} & VTK, OpenCV, Trimesh, PETSc, Keras, TensorFlow\\
+\textbf{Tools} & PyCharm, Visual Studio Code, Jupyter, Slurm
+\end{tabularx}
+
+\section{Publications}
+\begin{enumerate}
+\item \me, P.~Farahmand, G.~Satoh, S.~Anand. Entrapped powder removal using a graph-based orientation sequence optimization for powder bed fusion additive manufacturing processes. \emph{Proc.\ ASME MSEC 2024} (held jointly with NAMRC 52), Vol.~1, MSEC2024-124367.
+\item B.~Zhang, \me, M.~Tripathi, N.~Chandran, N.~Sanaei, L.~Ware, P.~Khare, S.~Anand. Design for additive manufacturing constrained topology optimization of liquid-to-air heat exchangers with ML-based turbulent flow considerations. \emph{Proc.\ ASME MSEC 2024}, MSEC2024-122417.
+\item M.~Tripathi, B.~Zhang, \me, N.~Chandran, L.~Ware, N.~Sanaei, S.~Anand, P.~Khare. Machine-learned turbulence model for topology optimization-based heat exchanger design framework. \emph{9th Thermal and Fluids Engineering Conference (TFEC 2024)}, TFEC-2024-50751.
+\item \me, S.~Anand. Structural and thermal generative design using reinforcement learning-based search strategy for additive manufacturing. \emph{Manufacturing Letters} 35, 564--575 (2023), NAMRC 51. \href{https://doi.org/10.1016/j.mfglet.2023.08.030}{doi:10.1016/j.mfglet.2023.08.030}
+\item A.~Xu, \me, M.~R.~Aryal, et al. Toward global availability of low-cost, patient-specific cranial implants: creation and validation of automated CranialRebuild freeware application. \emph{Acta Neurochirurgica} 165, 2219--2224 (2023). \href{https://doi.org/10.1007/s00701-023-05663-x}{doi:10.1007/s00701-023-05663-x}
+\item \me, M.~McConaha, S.~Anand. Integration of design for additive manufacturing constraints with multimaterial topology optimization of lattice structures for optimized thermal and mechanical properties. \emph{J.\ Manufacturing Science and Engineering} 144 (2022). \href{https://doi.org/10.1115/1.4052193}{doi:10.1115/1.4052193}
+\item \me, N.~Hertlein, S.~Anand. Multi-material topology optimization using variable density lattice structures for additive manufacturing. \emph{Procedia Manufacturing} 53, 327--337 (2021), NAMRC 49. \href{https://doi.org/10.1016/j.promfg.2021.06.089}{doi:10.1016/j.promfg.2021.06.089}
+\item \me, O.~Ghalsasi, M.~McConaha, A.~Xu, J.~Forbes, S.~Anand. Image processing-based method for automatic design of patient-specific cranial implant for additive manufacturing. \emph{Procedia Manufacturing} 53, 375--386 (2021), NAMRC 49. \href{https://doi.org/10.1016/j.promfg.2021.06.090}{doi:10.1016/j.promfg.2021.06.090}
+\item M.~McConaha, \me, S.~Anand. Design tool for topology optimization of self supporting variable density lattice structures for additive manufacturing. \emph{J.\ Manufacturing Science and Engineering} 143 (2021). \href{https://doi.org/10.1115/1.4049507}{doi:10.1115/1.4049507}
+\item M.~McConaha, \me, S.~Anand. Integration of machine tool accessibility of support structures with topology optimization for additive manufacturing. \emph{Procedia Manufacturing} 48, 634--642 (2020), NAMRC 48. \href{https://doi.org/10.1016/j.promfg.2020.05.092}{doi:10.1016/j.promfg.2020.05.092}
+\item N.~Hertlein, S.~Deshpande, \me, M.~Kumar, S.~Anand. Prediction of selective laser melting part quality using hybrid Bayesian network. \emph{Additive Manufacturing} 32, 101089 (2020). \href{https://doi.org/10.1016/j.addma.2020.101089}{doi:10.1016/j.addma.2020.101089}
+\item \me, M.~McConaha, S.~Anand. Topology optimization for multi-material lattice structures with tailorable material properties for additive manufacturing. \emph{Proc.\ ASME MSEC 2019}, Vol.~1. \href{https://doi.org/10.1115/MSEC2019-2989}{doi:10.1115/MSEC2019-2989}
+\end{enumerate}
+
+\section{Student Mentoring}
+\begin{itemize}
+\item Ph.D.\ research topic (2022): topology optimization of a 3D-printed CNC gantry for big-area AM machines.
+\item M.S.\ thesis (2022): topology optimization with build-orientation optimization using a support accessibility filter.
+\item M.S.\ thesis (2021): an image processing-based approach for AM of cranial implants.
+\end{itemize}
+\end{document}
